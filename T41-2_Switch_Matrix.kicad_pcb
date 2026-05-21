@@ -93,7 +93,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_575555ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -8780,7 +8779,7 @@
 		(at 106.5 147.75 90)
 		(descr "http://www.jst-mfg.com/product/pdf/eng/eXH.pdf")
 		(property "Reference" "J1"
-			(at 2.8 4 90)
+			(at 4.75 4.3 180)
 			(layer "B.SilkS")
 			(uuid "9c65baf4-1b41-4a90-91bd-a4e53895bbf6")
 			(effects
