@@ -9209,6 +9209,42 @@
 		(layer "Edge.Cuts")
 		(uuid "9f7a8135-9e1f-4014-b44c-e9e9bee6beb3")
 	)
+	(gr_text "OUT"
+		(at 103.5 148.3 0)
+		(layer "B.SilkS")
+		(uuid "68a9120e-0e51-4154-863b-b44db6df8fc2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 103.6 145.8 0)
+		(layer "B.SilkS")
+		(uuid "faeb37b4-6249-411f-a240-56e68bfe43d6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "3.3V"
+		(at 103.9 143.4 0)
+		(layer "B.SilkS")
+		(uuid "eefe3b94-c776-4d32-95bf-cb24b27cb302")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "KF5N V1.0"
 		(at 143.4 78.3 0)
 		(layer "B.SilkS")
